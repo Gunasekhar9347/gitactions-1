@@ -21,5 +21,5 @@ jobs:
   reusable-workflow:
     runs-on: ubuntu-latest
     steps:
-      - name: Run scripts from Original
-        run: echo "Hi, we are using the reusable file on git hub actions"
+      - name: Run another reusable repo
+        run: echo "Hi, we are using the reusable file anoother repo on git hub actions"
